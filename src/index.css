@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: hsl(220 13.2% 14.1%);
+    color: hsl(0 0% 98%);
+    overflow-x: hidden;
+  }
+  
+  #root {
+    min-height: 100vh;
+    width: 100%;
+  }
+}
+
+@layer components {
+  .card {
+    background-color: hsl(220 13.2% 18.1%);
+    border: 1px solid hsl(220 13.2% 22.1%);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px hsla(227, 22%, 5%, 0.2);
+  }
+  
+  .btn-primary {
+    background: linear-gradient(135deg, hsl(220 89.8% 46.1%), hsl(259 94.7% 75.9%));
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 150ms ease;
+  }
+  
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 24px hsla(227, 22%, 5%, 0.3);
+  }
+  
+  .btn-secondary {
+    background-color: hsl(220 13.2% 22.1%);
+    color: hsl(0 0% 98%);
+    border: 1px solid hsl(220 13.2% 28.1%);
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 150ms ease;
+  }
+  
+  .btn-secondary:hover {
+    background-color: hsl(220 13.2% 26.1%);
+  }
+}
